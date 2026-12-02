@@ -1,4 +1,4 @@
-
+import java.util.ArrayList;
 /**
  * Store details of club memberships.
  * 
