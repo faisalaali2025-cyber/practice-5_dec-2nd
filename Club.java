@@ -8,6 +8,9 @@ import java.util.ArrayList;
 public class Club
 {
     // Define any necessary fields here ...
+    // FIELD AND CONSTRUCTOR
+    private ArrayList<Membership> members;
+    
     
     /**
      * Constructor for objects of class Club
@@ -15,7 +18,7 @@ public class Club
     public Club()
     {
         // Initialise any fields here ...
-        
+       
     }
 
     /**
