@@ -28,6 +28,7 @@ public class Club
     public void join(Membership member)
     {
         members.add(member);
+        //passes the Membership object to the end of the end of the members list
     }
 
     /**
@@ -37,6 +38,8 @@ public class Club
     public int numberOfMembers()
     {
         return members.size();
+        // calls in a built-in method on the ArrayList taht 
+        //returns an int , this represents how many items are currently stored in it.
     }
     
     
