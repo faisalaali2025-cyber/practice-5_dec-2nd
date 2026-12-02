@@ -18,7 +18,7 @@ public class Club
     public Club()
     {
         // Initialise any fields here ...
-       
+        members = new ArrayList<>();
     }
 
     /**
@@ -27,6 +27,7 @@ public class Club
      */
     public void join(Membership member)
     {
+        members.add(member);
     }
 
     /**
@@ -35,6 +36,8 @@ public class Club
      */
     public int numberOfMembers()
     {
-        return 0;
+        return members.size();
     }
+    
+    
 }
